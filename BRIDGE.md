@@ -5,7 +5,7 @@
 在有蓝牙设备权限的 Linux 网关上构建并启动独立服务
 
 ```sh
-GOMAXPROCS=2 CGO_ENABLED=0 go build -o ble-bridge ./cmd/ble-bridge
+GOMAXPROCS=1 CGO_ENABLED=0 go build -o ble-bridge ./cmd/ble-bridge
 # BLE_BRIDGE_TOKEN 由部署环境注入私有令牌，无默认密钥
 ./ble-bridge -listen 0.0.0.0:8443 -tls-cert /etc/ble/cert.pem -tls-key /etc/ble/key.pem
 ```
@@ -22,7 +22,7 @@ GOMAXPROCS=2 CGO_ENABLED=0 go build -o ble-bridge ./cmd/ble-bridge
 
 ```sh
 python3 live/sim.py
-GOMAXPROCS=2 go test -p 1 .
+GOMAXPROCS=1 go test -p 1 .
 ```
 
 测试会自行启动独立 Python 进程使用随机端口并清理，验证默认构建的三轮发现和采集。真实网关的蓝牙访问仍需目标 Linux 硬件验收。

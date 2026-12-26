@@ -3,8 +3,8 @@ package main
 
 import (
 	"flag"
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-gatt/internal/bluez"
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-gatt/internal/gateway"
+	"github.com/ThingsPanel/thingspanel-plugin-ble-gatt/internal/bluez"
+	"github.com/ThingsPanel/thingspanel-plugin-ble-gatt/internal/gateway"
 	"log"
 	"net/http"
 	"os"

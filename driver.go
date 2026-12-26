@@ -16,7 +16,7 @@ import (
 	"strings"
 	"time"
 
-	native "github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-gatt/internal/bluez"
+	native "github.com/ThingsPanel/thingspanel-plugin-ble-gatt/internal/bluez"
 )
 
 type characteristic struct {

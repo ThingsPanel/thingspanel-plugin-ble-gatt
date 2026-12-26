@@ -13,8 +13,8 @@ import (
 	"testing"
 	"time"
 
-	native "github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-gatt/internal/bluez"
-	"github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-gatt/internal/gateway"
+	native "github.com/ThingsPanel/thingspanel-plugin-ble-gatt/internal/bluez"
+	"github.com/ThingsPanel/thingspanel-plugin-ble-gatt/internal/gateway"
 )
 
 func TestIndependentPythonBridge(t *testing.T) {

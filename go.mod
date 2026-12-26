@@ -1,4 +1,4 @@
-module github.com/ThingsPanel/thingspanel-connector-kit/connectors/ble-gatt
+module github.com/ThingsPanel/thingspanel-plugin-ble-gatt
 
 go 1.22
 
